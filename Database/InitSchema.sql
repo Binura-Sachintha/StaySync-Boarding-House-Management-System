@@ -1,0 +1,45 @@
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE IF NOT EXISTS Users (
+    UserID INTEGER PRIMARY KEY AUTOINCREMENT,
+    Username TEXT NOT NULL UNIQUE,
+    PasswordHash TEXT NOT NULL,
+    Role TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS Rooms (
+    RoomID INTEGER PRIMARY KEY AUTOINCREMENT,
+    RoomNumber TEXT NOT NULL UNIQUE,
+    Capacity INTEGER NOT NULL CHECK (Capacity > 0),
+    MonthlyRent REAL NOT NULL CHECK (MonthlyRent >= 0),
+    Status TEXT NOT NULL CHECK (Status IN ('Available', 'Occupied'))
+);
+
+CREATE TABLE IF NOT EXISTS Tenants (
+    TenantID INTEGER PRIMARY KEY AUTOINCREMENT,
+    FullName TEXT NOT NULL,
+    NICPassport TEXT NOT NULL UNIQUE,
+    Phone TEXT NOT NULL,
+    Address TEXT NOT NULL,
+    RoomID INTEGER NOT NULL,
+    RegistrationDate TEXT NOT NULL,
+    FOREIGN KEY (RoomID) REFERENCES Rooms (RoomID) ON DELETE RESTRICT
+);
+
+CREATE TABLE IF NOT EXISTS Payments (
+    PaymentID INTEGER PRIMARY KEY AUTOINCREMENT,
+    TenantID INTEGER NOT NULL,
+    Amount REAL NOT NULL CHECK (Amount > 0),
+    PaymentDate TEXT NOT NULL,
+    Status TEXT NOT NULL CHECK (Status IN ('Paid', 'Pending')),
+    FOREIGN KEY (TenantID) REFERENCES Tenants (TenantID) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS Complaints (
+    ComplaintID INTEGER PRIMARY KEY AUTOINCREMENT,
+    TenantID INTEGER NOT NULL,
+    Description TEXT NOT NULL,
+    DateSubmitted TEXT NOT NULL,
+    Status TEXT NOT NULL CHECK (Status IN ('Pending', 'InProgress', 'Resolved')),
+    FOREIGN KEY (TenantID) REFERENCES Tenants (TenantID) ON DELETE CASCADE
+);

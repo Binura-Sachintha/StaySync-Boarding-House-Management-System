@@ -1,0 +1,11 @@
+C:\Users\Binura\Projects\StaySync\StaySync.Models\bin\Release\net8.0\StaySync.Models.deps.json
+C:\Users\Binura\Projects\StaySync\StaySync.Models\bin\Release\net8.0\StaySync.Models.dll
+C:\Users\Binura\Projects\StaySync\StaySync.Models\bin\Release\net8.0\StaySync.Models.pdb
+C:\Users\Binura\Projects\StaySync\StaySync.Models\obj\Release\net8.0\StaySync.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Binura\Projects\StaySync\StaySync.Models\obj\Release\net8.0\StaySync.Models.AssemblyInfoInputs.cache
+C:\Users\Binura\Projects\StaySync\StaySync.Models\obj\Release\net8.0\StaySync.Models.AssemblyInfo.cs
+C:\Users\Binura\Projects\StaySync\StaySync.Models\obj\Release\net8.0\StaySync.Models.csproj.CoreCompileInputs.cache
+C:\Users\Binura\Projects\StaySync\StaySync.Models\obj\Release\net8.0\StaySync.Models.dll
+C:\Users\Binura\Projects\StaySync\StaySync.Models\obj\Release\net8.0\refint\StaySync.Models.dll
+C:\Users\Binura\Projects\StaySync\StaySync.Models\obj\Release\net8.0\StaySync.Models.pdb
+C:\Users\Binura\Projects\StaySync\StaySync.Models\obj\Release\net8.0\ref\StaySync.Models.dll

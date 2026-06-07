@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "OhmoxOl9JIo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\M S I\\OneDrive\\Desktop\\StaySync\\StaySync\\StaySync.Models\\StaySync.Models.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\M S I\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.27\\microsoft.windowsdesktop.app.ref.8.0.27.nupkg.sha512",
+    "C:\\Users\\M S I\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.27\\microsoft.netcore.app.ref.8.0.27.nupkg.sha512",
+    "C:\\Users\\M S I\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.27\\microsoft.aspnetcore.app.ref.8.0.27.nupkg.sha512"
+  ],
+  "logs": []
+}
