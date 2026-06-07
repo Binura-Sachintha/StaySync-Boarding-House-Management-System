@@ -1,0 +1,15 @@
+C:\Users\Binura\Projects\StaySync\StaySync.Common\bin\Release\net8.0-windows\StaySync.Common.deps.json
+C:\Users\Binura\Projects\StaySync\StaySync.Common\bin\Release\net8.0-windows\StaySync.Common.dll
+C:\Users\Binura\Projects\StaySync\StaySync.Common\bin\Release\net8.0-windows\StaySync.Common.pdb
+C:\Users\Binura\Projects\StaySync\StaySync.Common\bin\Release\net8.0-windows\StaySync.Models.dll
+C:\Users\Binura\Projects\StaySync\StaySync.Common\bin\Release\net8.0-windows\StaySync.Models.pdb
+C:\Users\Binura\Projects\StaySync\StaySync.Common\obj\Release\net8.0-windows\StaySync.Common.csproj.AssemblyReference.cache
+C:\Users\Binura\Projects\StaySync\StaySync.Common\obj\Release\net8.0-windows\StaySync.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Binura\Projects\StaySync\StaySync.Common\obj\Release\net8.0-windows\StaySync.Common.AssemblyInfoInputs.cache
+C:\Users\Binura\Projects\StaySync\StaySync.Common\obj\Release\net8.0-windows\StaySync.Common.AssemblyInfo.cs
+C:\Users\Binura\Projects\StaySync\StaySync.Common\obj\Release\net8.0-windows\StaySync.Common.csproj.CoreCompileInputs.cache
+C:\Users\Binura\Projects\StaySync\StaySync.Common\obj\Release\net8.0-windows\StaySync.B89BA79B.Up2Date
+C:\Users\Binura\Projects\StaySync\StaySync.Common\obj\Release\net8.0-windows\StaySync.Common.dll
+C:\Users\Binura\Projects\StaySync\StaySync.Common\obj\Release\net8.0-windows\refint\StaySync.Common.dll
+C:\Users\Binura\Projects\StaySync\StaySync.Common\obj\Release\net8.0-windows\StaySync.Common.pdb
+C:\Users\Binura\Projects\StaySync\StaySync.Common\obj\Release\net8.0-windows\ref\StaySync.Common.dll
