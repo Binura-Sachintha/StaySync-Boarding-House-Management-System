@@ -173,23 +173,6 @@ Additional documentation is available in the `docs` folder:
 * SetupGuide.md
 
 ---
-
-## Screenshots
-
-Recommended screenshots:
-
-1. Login Screen
-2. Dashboard
-3. Tenant Management
-4. Room Management
-5. Payment Management
-6. Complaint Management
-7. Reports Module
-8. Settings Page
-9. Room Occupancy Heat Map
-
----
-
 ## Contributors
 
 * Binura Sachintha
